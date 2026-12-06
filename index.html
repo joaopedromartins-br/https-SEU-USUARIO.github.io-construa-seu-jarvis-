@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Construa Seu Jarvis</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070d19;color:#eef7ff;
+font-family:Arial;line-height:1.7}
+header{text-align:center;padding:75px 20px;
+background:radial-gradient(circle,#16466b,#070d19 75%)}
+h1{font-size:clamp(38px,8vw,60px)}
+h1 span,h2{color:#62dcff}
+section{max-width:850px;margin:25px auto;padding:28px;
+background:#111e32;border:1px solid #304967;
+border-radius:18px}
+p{color:#b7c9dc}
+.btn{display:inline-block;background:#62dcff;
+color:#06111d;padding:16px 25px;border-radius:10px;
+font-weight:bold;text-decoration:none;margin:12px}
+.price{font-size:42px;color:#62dcff;font-weight:bold}
+footer{text-align:center;padding:30px;color:#91a8c0}
+</style>
+</head>
+<body>
+
+<header>
+<p>CURSO DE TECNOLOGIA E INTELIGÊNCIA ARTIFICIAL</p>
+<h1>CONSTRUA SEU <span>JARVIS</span></h1>
+<h2>Do zero ao avançado</h2>
+<p>Aprenda a desenvolver seu próprio assistente
+de inteligência artificial com programação e projetos.</p>
+<a class="btn" href="#comprar">QUERO MEU ACESSO</a>
+</header>
+
+<section>
+<h2>O que é o treinamento?</h2>
+<p>Um treinamento prático para aprender programação,
+inteligência artificial e desenvolvimento de assistentes
+virtuais, construindo seu próprio projeto Jarvis.</p>
+</section>
+
+<section>
+<h2>O que está incluído?</h2>
+<p>✓ Formação do básico ao avançado</p>
+<p>✓ Projetos práticos de programação</p>
+<p>✓ Desenvolvimento de assistente inteligente</p>
+<p>✓ Códigos e atividades de aprendizagem</p>
+<p>✓ Projeto final Jarvis</p>
+<p><strong>As aulas completas e os materiais são exclusivos
+para alunos com acesso confirmado.</strong></p>
+</section>
+
+<section id="comprar" style="text-align:center">
+<h2>ADQUIRA SEU ACESSO</h2>
+<p>Entre para o treinamento completo.</p>
+<div class="price">R$ 47,00</div>
+<p>Preço sugerido. Confira o valor no checkout.</p>
+<a class="btn" id="comprar" href="#">COMPRAR AGORA</a>
+<p id="status">Pagamento processado pela Kiwify.</p>
+</section>
+
+<footer>
+<strong>JARVIS LAB</strong>
+<p>Curso de Tecnologia e Inteligência Artificial</p>
+</footer>
+
+<script>
+const checkout = "";
+const botao = document.getElementById("comprar");
+if(checkout){
+  botao.href = checkout;
+}else{
+  botao.addEventListener("click",function(e){
+    e.preventDefault();
+    alert("Configure o link de checkout da Kiwify.");
+  });
+}
+</script>
+</body>
+</html>
