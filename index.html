@@ -31,7 +31,7 @@ footer{text-align:center;padding:30px;color:#91a8c0}
 <h2>Do zero ao avançado</h2>
 <p>Aprenda a desenvolver seu próprio assistente
 de inteligência artificial com programação e projetos.</p>
-<a class="btn" href="#comprar">QUERO MEU ACESSO</a>
+<a class="btn" href="#comprar-area">QUERO MEU ACESSO</a>
 </header>
 
 <section>
@@ -52,12 +52,12 @@ virtuais, construindo seu próprio projeto Jarvis.</p>
 para alunos com acesso confirmado.</strong></p>
 </section>
 
-<section id="comprar" style="text-align:center">
+<section id="comprar-area" style="text-align:center">
 <h2>ADQUIRA SEU ACESSO</h2>
 <p>Entre para o treinamento completo.</p>
 <div class="price">R$ 19,90</div>
 <p>Preço sugerido. Confira o valor no checkout.</p>
-<a class="btn" id="comprar" href="#">COMPRAR AGORA</a>
+<a class="btn" id="botao-comprar" href="#">COMPRAR AGORA</a>
 <p id="status">Pagamento processado pela Kiwify.</p>
 </section>
 
@@ -67,8 +67,8 @@ para alunos com acesso confirmado.</strong></p>
 </footer>
 
 <script>
-const checkout = "";
-const botao = document.getElementById("comprar");
+const checkout = "https://pay.kiwify.com.br/SEYXUre";
+const botao = document.getElementById("botao-comprar");
 if(checkout){
   botao.href = checkout;
 }else{
@@ -87,7 +87,7 @@ padding:20px;z-index:9999">
   border-radius:18px;padding:28px;max-width:360px;width:100%;
   text-align:center;color:#eef7ff;font-family:Arial">
     <h2 style="color:#62dcff">João Pedro Martins</h2>
-    <p>O link de checkout da Kiwify ainda precisa ser configurado.</p>
+    <p>Você será direcionado ao checkout seguro da Kiwify.</p>
     <button onclick="document.getElementById('aviso-jarvis').style.display='none'"
     style="background:#62dcff;border:0;border-radius:9px;
     padding:12px 24px;font-weight:bold">Fechar</button>
