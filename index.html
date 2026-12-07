@@ -55,7 +55,7 @@ para alunos com acesso confirmado.</strong></p>
 <section id="comprar" style="text-align:center">
 <h2>ADQUIRA SEU ACESSO</h2>
 <p>Entre para o treinamento completo.</p>
-<div class="price">R$ 47,00</div>
+<div class="price">R$ 19,90</div>
 <p>Preço sugerido. Confira o valor no checkout.</p>
 <a class="btn" id="comprar" href="#">COMPRAR AGORA</a>
 <p id="status">Pagamento processado pela Kiwify.</p>
@@ -74,9 +74,24 @@ if(checkout){
 }else{
   botao.addEventListener("click",function(e){
     e.preventDefault();
-    alert("Configure o link de checkout da Kiwify.");
+    const aviso = document.getElementById("aviso-jarvis");
+    aviso.style.display = "flex";
   });
 }
 </script>
+
+<div id="aviso-jarvis" style="display:none;position:fixed;inset:0;
+background:#000b;align-items:center;justify-content:center;
+padding:20px;z-index:9999">
+  <div style="background:#111e32;border:1px solid #62dcff;
+  border-radius:18px;padding:28px;max-width:360px;width:100%;
+  text-align:center;color:#eef7ff;font-family:Arial">
+    <h2 style="color:#62dcff">João Pedro Martins</h2>
+    <p>O link de checkout da Kiwify ainda precisa ser configurado.</p>
+    <button onclick="document.getElementById('aviso-jarvis').style.display='none'"
+    style="background:#62dcff;border:0;border-radius:9px;
+    padding:12px 24px;font-weight:bold">Fechar</button>
+  </div>
+</div>
 </body>
 </html>
